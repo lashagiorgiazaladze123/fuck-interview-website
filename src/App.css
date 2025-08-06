@@ -1,38 +1,287 @@
+body {
+  background: #181a20;
+  color: #f3f3f3;
+  font-family: 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+}
+
 .App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
+  background: #181a20;
+}
+
+.hero {
+  padding: 4rem 1rem 2rem 1rem;
+  text-align: center;
+}
+.hero-title {
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: #ff3b3f;
+  margin-bottom: 0.5rem;
+}
+.hero-tagline {
+  font-size: 1.5rem;
+  color: #f3f3f3;
+  margin-bottom: 2rem;
+}
+.cta-buttons {
+  display: flex;
+  gap: 1rem;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+}
+.btn {
+  padding: 0.75rem 2rem;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+  border: none;
+  cursor: pointer;
+  margin-bottom: 1rem;
+}
+.btn-primary {
+  background: #ff3b3f;
+  color: #fff;
+}
+.btn-primary:hover {
+  background: #ff5c5f;
+}
+.btn-secondary {
+  background: #23272f;
+  color: #fff;
+}
+.btn-secondary:hover {
+  background: #353a45;
+}
+.btn-pro {
+  background: linear-gradient(90deg, #ff3b3f 0%, #ffb347 100%);
+  color: #181a20;
+  font-weight: 700;
+}
+.btn-pro:hover {
+  background: linear-gradient(90deg, #ff5c5f 0%, #ffd580 100%);
 }
 
-.App-link {
-  color: #61dafb;
+.problem-solution {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 2rem 1rem;
+  background: #23272f;
+  border-radius: 20px;
+  box-shadow: 0 2px 16px 0 #0002;
+}
+.problem-solution h2 {
+  color: #ff3b3f;
+  margin-top: 0;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.features {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem 1rem;
+}
+.features-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+.feature-card {
+  background: #23272f;
+  border-radius: 16px;
+  padding: 1.5rem 2rem;
+  min-width: 250px;
+  max-width: 350px;
+  box-shadow: 0 2px 16px 0 #0002;
+}
+.feature-card h3 {
+  color: #ff3b3f;
+  margin-bottom: 1rem;
+}
+.feature-card.pro h3 {
+  color: #ffb347;
+}
+.feature-card ul {
+  list-style: disc inside;
+  color: #f3f3f3;
+}
+
+.shortcuts {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem 1rem;
+  background: #23272f;
+  border-radius: 20px;
+  box-shadow: 0 2px 16px 0 #0002;
+}
+.shortcuts h2 {
+  color: #ff3b3f;
+  margin-top: 0;
+  text-align: center;
+}
+.shortcuts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.shortcut-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background: #181a20;
+  border-radius: 10px;
+  border-left: 4px solid #ff3b3f;
+}
+.shortcut-item.pro-only {
+  border-left-color: #ffb347;
+}
+.shortcut-key {
+  background: #ff3b3f;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-family: 'Courier New', monospace;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+.shortcut-item.pro-only .shortcut-key {
+  background: #ffb347;
+  color: #181a20;
+}
+.shortcut-desc {
+  color: #f3f3f3;
+  font-size: 1rem;
+}
+
+.download {
+  text-align: center;
+  margin: 2rem 0;
+}
+.download-buttons {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+.download-note {
+  color: #ffb347;
+  font-size: 0.95rem;
+}
+
+/* Payment Modal Styles */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+.modal {
+  background: #23272f;
+  border-radius: 20px;
+  padding: 2rem;
+  max-width: 500px;
+  width: 90%;
+  box-shadow: 0 4px 32px 0 #0004;
+}
+.modal h3 {
+  color: #ff3b3f;
+  margin-top: 0;
+  text-align: center;
+}
+.payment-options {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+.btn-paypal {
+  background: #0070ba;
+  color: #fff;
+}
+.btn-paypal:hover {
+  background: #005ea6;
+}
+.btn-email {
+  background: #ffb347;
+  color: #181a20;
+}
+.btn-email:hover {
+  background: #ffd580;
+}
+.modal-note {
+  color: #888;
+  font-size: 0.9rem;
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.payment {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem 1rem;
+  background: #23272f;
+  border-radius: 20px;
+  box-shadow: 0 2px 16px 0 #0002;
+}
+.payment h2 {
+  color: #ff3b3f;
+  margin-top: 0;
+  text-align: center;
+}
+.payment-info {
+  text-align: center;
+}
+.payment-info p {
+  margin-bottom: 1rem;
+}
+.payment-info strong {
+  color: #ffb347;
+  font-size: 1.2rem;
+}
+.payment-info ul {
+  list-style: disc inside;
+  color: #f3f3f3;
+  text-align: left;
+  max-width: 400px;
+  margin: 1rem auto;
+}
+
+.faq {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem 1rem;
+  background: #23272f;
+  border-radius: 20px;
+  box-shadow: 0 2px 16px 0 #0002;
+}
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.faq-item h4 {
+  color: #ff3b3f;
+  margin-bottom: 0.5rem;
+}
+
+.footer {
+  margin-top: 3rem;
+  padding: 1.5rem 0 0.5rem 0;
+  text-align: center;
+  color: #888;
+  font-size: 1rem;
+  border-top: 1px solid #23272f;
+  background: #181a20;
 }
